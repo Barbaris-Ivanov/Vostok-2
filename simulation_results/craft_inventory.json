@@ -1,0 +1,186 @@
+{
+  "craft_name": "Vostok 1",
+  "craft_version": "1.12.0",
+  "meta_name": "Vostok 1",
+  "meta_version": null,
+  "part_count": 81,
+  "stage_count_meta": 6,
+  "size_m": [
+    6.5943737,
+    21.3183441,
+    6.59439373
+  ],
+  "metadata_mass_kg": 65618.1335,
+  "resources_units": {
+    "LiquidFuel": 4221.0,
+    "Oxidizer": 5159.0,
+    "SolidFuel": 16.0,
+    "MonoPropellant": 0.0,
+    "ElectricCharge": 50.0,
+    "Ablator": 20.0
+  },
+  "part_counts": {
+    "fairingSize1p5": 1,
+    "Size1p5.Tank.02": 1,
+    "EnginePlate1p5": 2,
+    "LiquidEngineRV-1": 16,
+    "liquidEngine3.v2": 1,
+    "Size1p5.Strut.Decoupler": 1,
+    "Size1p5.Tank.04": 1,
+    "Size1p5.Size1.Adapter.01": 1,
+    "fuelTank": 1,
+    "fuelTank.long": 1,
+    "LiquidEngineRK-7": 5,
+    "radialDecoupler": 4,
+    "Size1p5.Tank.05": 4,
+    "delta.small": 4,
+    "launchClamp1": 8,
+    "Size1p5.Tank.01": 1,
+    "Size1p5.Size0.Adapter.01": 1,
+    "radPanelSm": 3,
+    "longAntenna": 8,
+    "liquidEngineMini.v2": 1,
+    "Size1p5.Size1.Adapter.02": 1,
+    "monopropMiniSphere": 12,
+    "kv1Pod": 1,
+    "sensorBarometer": 1,
+    "SurfAntenna": 1
+  },
+  "fuel_kg": {
+    "boosters": 24000.0,
+    "core": 18000.0,
+    "upper": 3300.0,
+    "service": 1600.0
+  },
+  "engine_groups": {
+    "boosters": [
+      [
+        260000.0,
+        300.0,
+        285.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        260000.0,
+        300.0,
+        285.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        260000.0,
+        300.0,
+        285.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        260000.0,
+        300.0,
+        285.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ]
+    ],
+    "core": [
+      [
+        260000.0,
+        300.0,
+        285.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ]
+    ],
+    "upper": [
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        32000.0,
+        310.0,
+        280.0
+      ],
+      [
+        60000.0,
+        345.0,
+        85.0
+      ]
+    ],
+    "service": [
+      [
+        20000.0,
+        320.0,
+        270.0
+      ]
+    ]
+  },
+  "craft_sha256": "e4e5ae5638ebdb223e37460b74df59b6b71d383e526c263a0a6f152a7b69280d",
+  "mission_name": "Vostok 2",
+  "model_notes": [
+    "Тяга и Isp — справочные штатные значения, не измерения конкретной установки KSP.",
+    "Распределение топлива по группам приближённое: отдельные баки LFO, без перетока через ступени."
+  ]
+}
